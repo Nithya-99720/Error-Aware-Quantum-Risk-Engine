@@ -1,33 +1,20 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-dist/
-build/
 
-# Virtual environments
+# Python virtual environment
 .venv/
 venv/
-env/
 
-# Jupyter
-.ipynb_checkpoints/
+# Python cache
+__pycache__/
+*.py[cod]
 
-# VS Code local settings
+# IDE files
 .vscode/
+.idea/
 
-# Environment variables and credentials
-.env
-.env.*
+# Temporary files
+*.tmp
+*.log
 
-# Local data and experiment outputs
-data/raw/*
-data/processed/*
-results/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
-!results/.gitkeep
-
-# Operating system
+# OS files
 .DS_Store
 Thumbs.db

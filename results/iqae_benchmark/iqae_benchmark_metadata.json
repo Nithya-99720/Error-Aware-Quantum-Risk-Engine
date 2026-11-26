@@ -1,0 +1,38 @@
+{
+    "python_version": "3.12.5",
+    "qiskit_version": "2.5.1",
+    "qiskit_algorithms_version": "0.4.0",
+    "state_qubits": 3,
+    "epsilon": 0.01,
+    "alpha": 0.05,
+    "shots_per_round": 2000,
+    "seed": 42,
+    "c_approx": 0.1,
+    "true_amplitude": 0.4399308171160638,
+    "objective_qubit": 3,
+    "total_circuit_qubits": 5,
+    "custom_grover_powers": [
+        0,
+        15,
+        22
+    ],
+    "qiskit_grover_powers": [
+        0,
+        0,
+        3
+    ],
+    "custom_total_shots": 6000,
+    "qiskit_calculated_total_shots": 6000,
+    "custom_grover_operator_applications": 74000,
+    "qiskit_grover_operator_applications": 6000,
+    "custom_expanded_oracle_invocations": 154000,
+    "qiskit_reported_shots": null,
+    "qiskit_reported_oracle_queries": 6000,
+    "resource_accounting_notes": {
+        "total_shots": "Measurement shots summed over all IQAE rounds.",
+        "grover_operator_applications": "Sum of shots multiplied by Grover iterations for each round.",
+        "custom_expanded_oracle_invocations": "Custom convention: sum of shots multiplied by (2 * Grover iterations + 1). Includes initial state preparation and A/A-dagger operations.",
+        "qiskit_reported_oracle_queries": "Preserved from Qiskit's result.num_oracle_queries. Do not compare directly with the custom expanded oracle-invocation count.",
+        "qiskit_total_shots": "Calculated as number of returned Grover powers multiplied by configured StatevectorSampler shots per round. The result.shots property is preserved separately and may be None."
+    }
+}

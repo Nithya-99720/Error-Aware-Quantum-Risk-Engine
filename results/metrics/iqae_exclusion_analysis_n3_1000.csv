@@ -1,0 +1,2 @@
+total_trials,completed_trials,failed_trials,round_1_exclusions,later_round_exclusions,exclusions_at_failed_update,trials_without_exclusion,total_trials_with_exclusion,failures_after_previous_exclusion,failures_at_first_exclusion,final_ci_coverage_completed,final_ci_misses_completed,empirical_coverage_failure_penalized
+1000,984,16,25,13,0,962,38,16,0,0.9776422764227642,22,0.962

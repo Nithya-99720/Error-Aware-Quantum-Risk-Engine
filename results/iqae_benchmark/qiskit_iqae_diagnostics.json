@@ -1,0 +1,21 @@
+{
+    "result_repr": "<qiskit_algorithms.amplitude_estimators.iae.IterativeAmplitudeEstimationResult object at 0x000001AAF5F34E90>",
+    "estimation": 0.4387744643053434,
+    "confidence_interval": [
+        0.4344592847181417,
+        0.443089643892545
+    ],
+    "powers": [
+        0,
+        0,
+        3
+    ],
+    "number_of_rounds": 3,
+    "reported_shots": null,
+    "calculated_total_shots": 6000,
+    "reported_num_oracle_queries": 6000,
+    "calculated_grover_operator_applications": 6000,
+    "epsilon_estimated": 0.004315179587201651,
+    "runtime_seconds": 0.17848869995214045,
+    "shots_per_round_configuration": 2000
+}

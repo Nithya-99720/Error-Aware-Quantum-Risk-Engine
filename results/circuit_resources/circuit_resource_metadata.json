@@ -1,0 +1,25 @@
+{
+    "python_version": "3.12.5",
+    "qiskit_version": "2.5.1",
+    "minimum_state_qubits": 3,
+    "maximum_state_qubits": 8,
+    "c_approx": 0.1,
+    "basis_gates": [
+        "u",
+        "cx"
+    ],
+    "optimization_level": 1,
+    "transpile_seed": 42,
+    "components": [
+        "state_preparation",
+        "payoff_oracle",
+        "grover_operator"
+    ],
+    "notes": [
+        "Ideal logical-circuit resource measurements.",
+        "No hardware noise is simulated.",
+        "Transpiled metrics use the same basis for every circuit.",
+        "Two-qubit gate counts are used as a logical entangling-gate metric.",
+        "These measurements do not establish quantum advantage."
+    ]
+}

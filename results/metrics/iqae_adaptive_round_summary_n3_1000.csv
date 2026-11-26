@@ -1,0 +1,4 @@
+round,trials_reaching_round,completed_updates,failed_updates,mean_nominal_confidence,probability_ci_covered,probability_ci_coverage,previous_theta_contained_truth,previous_theta_excluded_truth,conditional_probability_ci_covered,conditional_probability_ci_missed,conditional_probability_ci_coverage,updated_theta_covered_completed,updated_theta_coverage_completed
+1,1000,1000,0,0.975,975,0.975,1000,0,975,25,0.975,975,0.975
+2,1000,987,13,0.9916666666666667,987,0.987,975,25,963,12,0.9876923076923076,963,0.9756838905775076
+3,275,272,3,0.9958333333333333,274,0.9963636363636363,268,7,267,1,0.996268656716418,267,0.9816176470588235

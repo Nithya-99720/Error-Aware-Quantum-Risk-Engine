@@ -1,0 +1,3 @@
+estimator,true_amplitude,estimated_amplitude,ci_lower,ci_upper,absolute_error,ci_width,ci_contains_true,converged,rounds,total_shots,grover_powers,total_grover_iterations,grover_operator_applications,expanded_oracle_invocations,reported_oracle_queries,runtime_seconds
+custom,0.4399308171160638,0.44015364670250573,0.43962793196992095,0.4406793614350905,0.00022282958644193052,0.0010514294651695621,True,True,3,6000,"[0, 15, 22]",74000,74000,154000.0,,1.5547806000104174
+qiskit,0.4399308171160638,0.4387744643053434,0.4344592847181417,0.443089643892545,0.0011563528107204069,0.008630359174403301,True,True,3,6000,"[0, 0, 3]",3,6000,,6000.0,0.17848869995214045

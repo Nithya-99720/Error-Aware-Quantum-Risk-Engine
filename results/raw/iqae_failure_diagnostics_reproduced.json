@@ -1,0 +1,914 @@
+[
+    {
+        "seed": 20270061,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 3,
+            "iterations": 24,
+            "shots": 2000,
+            "good_counts": 1372,
+            "bad_counts": 628,
+            "observed_probability": 0.686,
+            "probability_ci": [
+                0.6555010825943688,
+                0.7154077429777312
+            ],
+            "round_confidence_spent": 0.004166666666666667,
+            "previous_theta_intervals": [
+                [
+                    0.6926550370875989,
+                    0.6945764706655438
+                ],
+                [
+                    0.724207308375008,
+                    0.724324217420077
+                ]
+            ],
+            "seed": 20270063,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 828,
+                "bad_counts": 1172,
+                "observed_probability": 0.414,
+                "probability_ci": [
+                    0.38924294307710994,
+                    0.43907781240580507
+                ],
+                "theta_intervals": [
+                    [
+                        0.6737147212030218,
+                        0.724324217420077
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.38924294307711,
+                    0.43907781240580507
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            },
+            {
+                "round_number": 2,
+                "iterations": 15,
+                "shots": 2000,
+                "good_counts": 441,
+                "bad_counts": 1559,
+                "observed_probability": 0.2205,
+                "probability_ci": [
+                    0.19651580099164986,
+                    0.24589225338239395
+                ],
+                "theta_intervals": [
+                    [
+                        0.6926550370875989,
+                        0.6945764706655438
+                    ],
+                    [
+                        0.724207308375008,
+                        0.724324217420077
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4077877664551172,
+                    0.43907781240580507
+                ],
+                "confidence_spent": 0.008333333333333333,
+                "oracle_queries": 62000
+            }
+        ]
+    },
+    {
+        "seed": 20270165,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 460,
+            "bad_counts": 1540,
+            "observed_probability": 0.23,
+            "probability_ci": [
+                0.20562391713415484,
+                0.2557360044653292
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7320984212740899,
+                    0.7827014183541887
+                ]
+            ],
+            "seed": 20270166,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 944,
+                "bad_counts": 1056,
+                "observed_probability": 0.472,
+                "probability_ci": [
+                    0.4468011453642244,
+                    0.49730326803132135
+                ],
+                "theta_intervals": [
+                    [
+                        0.7320984212740899,
+                        0.7827014183541887
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4468011453642244,
+                    0.4973032680313213
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270173,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 447,
+            "bad_counts": 1553,
+            "observed_probability": 0.2235,
+            "probability_ci": [
+                0.19939007304796927,
+                0.24900277701460508
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7361016008126647,
+                    0.7867043975837621
+                ]
+            ],
+            "seed": 20270174,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 952,
+                "bad_counts": 1048,
+                "observed_probability": 0.476,
+                "probability_ci": [
+                    0.4507832640038281,
+                    0.5013062327004749
+                ],
+                "theta_intervals": [
+                    [
+                        0.7361016008126647,
+                        0.7867043975837621
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4507832640038282,
+                    0.5013062327004748
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270178,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 437,
+            "bad_counts": 1563,
+            "observed_probability": 0.2185,
+            "probability_ci": [
+                0.194600651266821,
+                0.24381754171959727
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7275926643353015,
+                    0.7781959239723224
+                ]
+            ],
+            "seed": 20270179,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 935,
+                "bad_counts": 1065,
+                "observed_probability": 0.4675,
+                "probability_ci": [
+                    0.44232318535637205,
+                    0.49279800963654596
+                ],
+                "theta_intervals": [
+                    [
+                        0.7275926643353015,
+                        0.7781959239723224
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.44232318535637205,
+                    0.492798009636546
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270285,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 3,
+            "iterations": 24,
+            "shots": 2000,
+            "good_counts": 1385,
+            "bad_counts": 615,
+            "observed_probability": 0.6925,
+            "probability_ci": [
+                0.6621518757193606,
+                0.7217187442619584
+            ],
+            "round_confidence_spent": 0.004166666666666667,
+            "previous_theta_intervals": [
+                [
+                    0.6928109353186697,
+                    0.6947324880363763
+                ],
+                [
+                    0.7240512910041755,
+                    0.724324217420077
+                ]
+            ],
+            "seed": 20270287,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 828,
+                "bad_counts": 1172,
+                "observed_probability": 0.414,
+                "probability_ci": [
+                    0.38924294307710994,
+                    0.43907781240580507
+                ],
+                "theta_intervals": [
+                    [
+                        0.6737147212030218,
+                        0.724324217420077
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.38924294307711,
+                    0.43907781240580507
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            },
+            {
+                "round_number": 2,
+                "iterations": 15,
+                "shots": 2000,
+                "good_counts": 433,
+                "bad_counts": 1567,
+                "observed_probability": 0.2165,
+                "probability_ci": [
+                    0.19268633635415225,
+                    0.24174199722130685
+                ],
+                "theta_intervals": [
+                    [
+                        0.6928109353186697,
+                        0.6947324880363763
+                    ],
+                    [
+                        0.7240512910041755,
+                        0.724324217420077
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.40794099499531083,
+                    0.43907781240580507
+                ],
+                "confidence_spent": 0.008333333333333333,
+                "oracle_queries": 62000
+            }
+        ]
+    },
+    {
+        "seed": 20270350,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 448,
+            "bad_counts": 1552,
+            "observed_probability": 0.224,
+            "probability_ci": [
+                0.19986929733219727,
+                0.24952101909045926
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7285941608686866,
+                    0.779197358746199
+                ]
+            ],
+            "seed": 20270351,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 937,
+                "bad_counts": 1063,
+                "observed_probability": 0.4685,
+                "probability_ci": [
+                    0.44331811142242905,
+                    0.49379935429473126
+                ],
+                "theta_intervals": [
+                    [
+                        0.7285941608686866,
+                        0.779197358746199
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4433181114224291,
+                    0.4937993542947313
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270518,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 446,
+            "bad_counts": 1554,
+            "observed_probability": 0.223,
+            "probability_ci": [
+                0.19891089968525041,
+                0.24848448413382646
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7300961678631275,
+                    0.7806992767613602
+                ]
+            ],
+            "seed": 20270519,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 940,
+                "bad_counts": 1060,
+                "observed_probability": 0.47,
+                "probability_ci": [
+                    0.444810689308693,
+                    0.4953011825297629
+                ],
+                "theta_intervals": [
+                    [
+                        0.7300961678631275,
+                        0.7806992767613602
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.44481068930869305,
+                    0.49530118252976296
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270522,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 441,
+            "bad_counts": 1559,
+            "observed_probability": 0.2205,
+            "probability_ci": [
+                0.19651580099164986,
+                0.24589225338239395
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7285941608686866,
+                    0.779197358746199
+                ]
+            ],
+            "seed": 20270523,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 937,
+                "bad_counts": 1063,
+                "observed_probability": 0.4685,
+                "probability_ci": [
+                    0.44331811142242905,
+                    0.49379935429473126
+                ],
+                "theta_intervals": [
+                    [
+                        0.7285941608686866,
+                        0.779197358746199
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4433181114224291,
+                    0.4937993542947313
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270532,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 429,
+            "bad_counts": 1571,
+            "observed_probability": 0.2145,
+            "probability_ci": [
+                0.19077286461099877,
+                0.23966561157708724
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7290948610661578,
+                    0.7796980287961827
+                ]
+            ],
+            "seed": 20270533,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 938,
+                "bad_counts": 1062,
+                "observed_probability": 0.469,
+                "probability_ci": [
+                    0.443815612217665,
+                    0.49429998886867854
+                ],
+                "theta_intervals": [
+                    [
+                        0.7290948610661578,
+                        0.7796980287961827
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.44381561221766497,
+                    0.4942999888686786
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270552,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 422,
+            "bad_counts": 1578,
+            "observed_probability": 0.211,
+            "probability_ci": [
+                0.18742634379583528,
+                0.23602988698004204
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7280934287945287,
+                    0.7786966573076148
+                ]
+            ],
+            "seed": 20270553,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 936,
+                "bad_counts": 1064,
+                "observed_probability": 0.468,
+                "probability_ci": [
+                    0.4428206358003817,
+                    0.49329869455227804
+                ],
+                "theta_intervals": [
+                    [
+                        0.7280934287945287,
+                        0.7786966573076148
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4428206358003818,
+                    0.4932986945522781
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270566,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 465,
+            "bad_counts": 1535,
+            "observed_probability": 0.2325,
+            "probability_ci": [
+                0.20802378620523404,
+                0.25832347554904184
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7275926643353015,
+                    0.7781959239723224
+                ]
+            ],
+            "seed": 20270567,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 935,
+                "bad_counts": 1065,
+                "observed_probability": 0.4675,
+                "probability_ci": [
+                    0.44232318535637205,
+                    0.49279800963654596
+                ],
+                "theta_intervals": [
+                    [
+                        0.7275926643353015,
+                        0.7781959239723224
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.44232318535637205,
+                    0.492798009636546
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270594,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 413,
+            "bad_counts": 1587,
+            "observed_probability": 0.2065,
+            "probability_ci": [
+                0.18312758365248424,
+                0.2313514842134476
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7310973532467899,
+                    0.7817004052623924
+                ]
+            ],
+            "seed": 20270595,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 942,
+                "bad_counts": 1058,
+                "observed_probability": 0.471,
+                "probability_ci": [
+                    0.44580586703621766,
+                    0.4963022755721736
+                ],
+                "theta_intervals": [
+                    [
+                        0.7310973532467899,
+                        0.7817004052623924
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4458058670362177,
+                    0.49630227557217355
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270606,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 445,
+            "bad_counts": 1555,
+            "observed_probability": 0.2225,
+            "probability_ci": [
+                0.1984317773661089,
+                0.24796614032672676
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7401032261605559,
+                    0.7907058536321319
+                ]
+            ],
+            "seed": 20270607,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 960,
+                "bad_counts": 1040,
+                "observed_probability": 0.48,
+                "probability_ci": [
+                    0.4547669896892319,
+                    0.5053075905512472
+                ],
+                "theta_intervals": [
+                    [
+                        0.7401032261605559,
+                        0.7907058536321319
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4547669896892319,
+                    0.5053075905512473
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270712,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 449,
+            "bad_counts": 1551,
+            "observed_probability": 0.2245,
+            "probability_ci": [
+                0.20034857241657092,
+                0.25003921048208594
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7280934287945287,
+                    0.7786966573076148
+                ]
+            ],
+            "seed": 20270713,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 936,
+                "bad_counts": 1064,
+                "observed_probability": 0.468,
+                "probability_ci": [
+                    0.4428206358003817,
+                    0.49329869455227804
+                ],
+                "theta_intervals": [
+                    [
+                        0.7280934287945287,
+                        0.7786966573076148
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.4428206358003818,
+                    0.4932986945522781
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270781,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 2,
+            "iterations": 15,
+            "shots": 2000,
+            "good_counts": 432,
+            "bad_counts": 1568,
+            "observed_probability": 0.216,
+            "probability_ci": [
+                0.1922078890403947,
+                0.2412229799966451
+            ],
+            "round_confidence_spent": 0.008333333333333333,
+            "previous_theta_intervals": [
+                [
+                    0.7260901715589357,
+                    0.7766935275007387
+                ]
+            ],
+            "seed": 20270782,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 932,
+                "bad_counts": 1068,
+                "observed_probability": 0.466,
+                "probability_ci": [
+                    0.4408309851422209,
+                    0.4912958038007833
+                ],
+                "theta_intervals": [
+                    [
+                        0.7260901715589357,
+                        0.7766935275007387
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.44083098514222097,
+                    0.49129580380078325
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            }
+        ]
+    },
+    {
+        "seed": 20270853,
+        "status": "FAILED",
+        "failure_details": {
+            "failed_round": 3,
+            "iterations": 25,
+            "shots": 2000,
+            "good_counts": 878,
+            "bad_counts": 1122,
+            "observed_probability": 0.439,
+            "probability_ci": [
+                0.40717053113366714,
+                0.4711870660255974
+            ],
+            "round_confidence_spent": 0.004166666666666667,
+            "previous_theta_intervals": [
+                [
+                    0.6936270794623594,
+                    0.6955493108501393
+                ],
+                [
+                    0.7232344681904126,
+                    0.724324217420077
+                ]
+            ],
+            "seed": 20270855,
+            "reason": "Empty feasible-set intersection"
+        },
+        "completed_rounds": [
+            {
+                "round_number": 1,
+                "iterations": 0,
+                "shots": 2000,
+                "good_counts": 828,
+                "bad_counts": 1172,
+                "observed_probability": 0.414,
+                "probability_ci": [
+                    0.38924294307710994,
+                    0.43907781240580507
+                ],
+                "theta_intervals": [
+                    [
+                        0.6737147212030218,
+                        0.724324217420077
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.38924294307711,
+                    0.43907781240580507
+                ],
+                "confidence_spent": 0.025,
+                "oracle_queries": 2000
+            },
+            {
+                "round_number": 2,
+                "iterations": 15,
+                "shots": 2000,
+                "good_counts": 392,
+                "bad_counts": 1608,
+                "observed_probability": 0.196,
+                "probability_ci": [
+                    0.17311482372526033,
+                    0.2204175767659863
+                ],
+                "theta_intervals": [
+                    [
+                        0.6936270794623594,
+                        0.6955493108501393
+                    ],
+                    [
+                        0.7232344681904126,
+                        0.724324217420077
+                    ]
+                ],
+                "amplitude_ci": [
+                    0.40874330874026465,
+                    0.43907781240580507
+                ],
+                "confidence_spent": 0.008333333333333333,
+                "oracle_queries": 62000
+            }
+        ]
+    }
+]

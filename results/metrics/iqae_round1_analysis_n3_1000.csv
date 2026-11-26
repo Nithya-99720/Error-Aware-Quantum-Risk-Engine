@@ -1,0 +1,2 @@
+round,num_trials,true_amplitude,shots_per_trial,round_alpha,nominal_interval_confidence,covered_trials,missed_trials,observed_coverage,observed_miss_rate,expected_nominal_miss_rate,observed_probability_too_high,observed_probability_too_low,expected_good_count,mean_good_count,median_good_count,mean_observed_probability,mean_z_score,std_z_score
+1,1000,0.4399308171160638,2000,0.025,0.975,975,25,0.975,0.025,0.025,13,12,879.8616342321276,880.658,881.0,0.440329,0.03587439242503933,0.9864223261374088

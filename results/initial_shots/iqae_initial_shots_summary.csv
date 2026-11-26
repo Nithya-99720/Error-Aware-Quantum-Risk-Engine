@@ -1,0 +1,4 @@
+initial_shots,later_round_shots,num_trials,completed_trials,failed_trials,estimator_success_rate,coverage_completed_trials,coverage_all_trials_failure_penalized,first_round_exclusion_count,first_round_exclusion_rate,mean_absolute_error,median_absolute_error,mean_rounds,mean_total_shots,mean_oracle_queries
+2000,2000,200,199,1,0.995,0.9849246231155779,0.98,4,0.02,0.0005276826055356245,0.0001676371969923096,2.3165829145728645,4633.165829145729,93316.58291457286
+4000,2000,200,198,2,0.99,0.98989898989899,0.98,4,0.02,0.00452317873551285,0.005387568252283315,2.0,6000.0,90000.0
+8000,2000,200,200,0,1.0,0.98,0.98,4,0.02,0.003289825653716621,0.004127104107861768,2.0,10000.0,130000.0

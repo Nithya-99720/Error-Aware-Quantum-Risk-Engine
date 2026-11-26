@@ -1,0 +1,2 @@
+num_trials,true_amplitude,true_theta,empirical_coverage,nominal_confidence,convergence_rate,first_exclusion_count,first_exclusion_rate,mean_absolute_error,median_absolute_error,mean_ci_width,mean_rounds,mean_oracle_queries,mean_shots
+200,0.4399308171160638,0.7251835351670914,0.98,0.95,1.0,4,0.02,0.0005363046117482314,0.0001800755032491108,0.001669111358079881,2.34,95540,4680
