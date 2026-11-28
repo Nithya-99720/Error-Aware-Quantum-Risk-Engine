@@ -50,7 +50,7 @@ V_iqae
 V_noisy
 ```
 
-Two rungs (strike snap, truncation) were added to the project plan because the grid design forces them. See `docs/PERSON3_RESULTS_AND_VIVA.md`.
+Two rungs (strike snap, truncation) were added to the project plan because the grid design forces them. See `docs/PERSON3_RESULTS.md`.
 
 ---
 
@@ -82,7 +82,7 @@ Terminal prices follow risk-neutral GBM, `S_T = S0·exp[(r − q − σ²/2)T + 
 │   ├── aer_validation/ circuit_resources/ iqae_* /  # Person B outputs
 │   └── person3/{tables,figures,cache}/              # Person C outputs
 └── docs/
-    ├── PERSON3_RESULTS_AND_VIVA.md
+    ├── PERSON3_RESULTS.md
     └── VERIFICATION_REPORT_A_and_B.md
 ```
 
@@ -183,7 +183,7 @@ The full pipeline was run independently on two machines (Windows and Linux). The
 
 | Document | What it covers |
 |---|---|
-| [`docs/PERSON3_RESULTS_AND_VIVA.md`](docs/PERSON3_RESULTS_AND_VIVA.md) | Results, hypothesis table, limitations and viva answers. |
+| [`docs/PERSON3_RESULTS.md`](docs/PERSON3_RESULTS.md) | Results, hypothesis table, limitations. |
 | [`docs/VERIFICATION_REPORT_A_and_B.md`](docs/VERIFICATION_REPORT_A_and_B.md) | Independent audit of Person A and Person B, with 11 findings. |
 | [`person2_HANDOFF.md`](person2_HANDOFF.md) | Person B's interfaces and benchmark notes. |
 | [`person2_quantum_engine/PAYOFF_ORACLE_NOTES.md`](person2_quantum_engine/PAYOFF_ORACLE_NOTES.md) | Payoff oracle design notes. |
