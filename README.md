@@ -67,6 +67,7 @@ Terminal prices follow risk-neutral GBM, `S_T = S0·exp[(r − q − σ²/2)T + 
 ```text
 .
 ├── README.md
+├── person2_HANDOFF.md
 ├── requirements.txt
 ├── data/
 │   ├── raw/                       # source files, with source notes and hashes
@@ -84,7 +85,7 @@ Terminal prices follow risk-neutral GBM, `S_T = S0·exp[(r − q − σ²/2)T + 
 └── docs/
     ├── PERSON3_RESULTS.md
     └── VERIFICATION_REPORT_A_and_B.md
-    └── person2_HANDOFF
+   
 
 ```
 
