@@ -1,0 +1,37 @@
+{
+  "_comment": "Single source of truth for every Person C experiment. Figures and tables are regenerated from this file; change a seed here and rerun.",
+  "as_of": "2026-11-06",
+  "n_circuit": [3, 4, 5, 6, 7, 8],
+  "n_noisy": [3, 4, 5],
+  "n_floor_table": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "headline_n": 5,
+  "c_approx_delivered": 0.1,
+  "c_approx_sweep": [0.5, 0.3, 0.2, 0.1, 0.05, 0.03, 0.02, 0.01, 0.005, 0.003, 0.001],
+  "iqae": {
+    "alpha": 0.05,
+    "repeats": 200,
+    "shots_per_round": 100,
+    "shots_per_round_delivered": 2000,
+    "max_rounds": 40,
+    "max_grover_iterations": 5000000,
+    "epsilon_price_grid": [20.0, 10.0, 5.0, 2.0, 1.0, 0.5, 0.2, 0.1, 0.05],
+    "seed_base": 20261126
+  },
+  "monte_carlo": {
+    "repeats": 200,
+    "n_samples_grid": [1000, 4000, 16000, 64000, 256000, 1024000],
+    "seed_base": 31415926
+  },
+  "noise": {
+    "p_grid": [1e-5, 1e-4, 1e-3, 1e-2],
+    "k_grid_by_n": {"3": [0, 1, 2, 3, 4, 6, 8], "4": [0, 1, 2, 3, 4], "5": [0, 1, 2, 3]},
+    "c_approx": 0.1,
+    "seed_base": 7777
+  },
+  "sensitivity": {"sigma_rel": 0.01, "r_abs": 0.005, "q_abs": 0.003},
+  "cost_model": {
+    "_comment": "Assumptions, not measurements. Used only for the break-even curve; the headline crossover uses oracle-call COUNTS, which need no assumption.",
+    "grover_gate_time_ns_two_qubit": 300,
+    "mc_sample_time_ns": 10
+  }
+}

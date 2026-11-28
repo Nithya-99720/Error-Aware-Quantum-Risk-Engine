@@ -6,6 +6,7 @@ venv/
 # Python cache
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
 # IDE files
 .vscode/
@@ -18,3 +19,8 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Person C generated intermediate data
+results/person3/raw/
+results/person3/cache/
+

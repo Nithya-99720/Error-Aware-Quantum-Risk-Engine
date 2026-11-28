@@ -1,0 +1,41 @@
+group,check,expected,observed,abs_diff,tolerance,status,note
+A-inputs,S0 equals last official NSE close,25030.35,25030.35,0.0,1e-09,PASS,
+A-inputs,sigma(90d) recomputed from raw closes,0.12963390243844902,0.1296339024384466,2.4147350785597155e-15,1e-12,PASS,"90 log returns, ddof=1, sqrt(252)"
+A-inputs,sigma(180d) recomputed,0.157380413555748,0.15738041355574767,3.3306690738754696e-16,1e-12,PASS,
+A-inputs,sigma(250d) recomputed,0.14380125542682,0.14380125542682098,9.71445146547012e-16,1e-12,PASS,
+A-inputs,r = (365/91) ln(1+y*91/365),0.05854071082141279,0.05854071082141279,0.0,1e-14,PASS,
+A-inputs,T = 32/365,0.08767123287671233,0.08767123287671233,0.0,1e-15,PASS,
+A-inputs,F = S0 exp((r-q)T),25128.062775786286,25128.062775786286,0.0,1e-08,PASS,
+A-inputs,calendar days to expiry,32,32,0,0,PASS,
+A-valuation,V_BS(actual strike) independent,372.143613207039,372.1436132070394,3.979039320256561e-13,1e-08,PASS,
+A-grid,n=3 K_grid is a node,0.0,0.0,0.0,1e-08,PASS,
+A-grid,n=4 K_grid is a node,0.0,0.0,0.0,1e-08,PASS,
+A-grid,n=5 K_grid is a node,0.0,0.0,0.0,1e-08,PASS,
+A-grid,n=6 K_grid is a node,0.0,0.0,0.0,1e-08,PASS,
+A-grid,n=7 K_grid is a node,0.0,0.0,0.0,1e-08,PASS,
+A-grid,n=8 K_grid is a node,0.0,0.0,0.0,1e-08,PASS,
+A-grid,max |p_independent - p_A| over n=3..8,0.0,2.680147770384167e-16,2.680147770384167e-16,1e-12,PASS,
+A-grid,max |V_grid independent - V_grid A|,0.0,0.0,0.0,1e-08,PASS,
+A-grid,max |floor independent - floor A| (quadrature),0.0,1.1700535651471e-08,1.1700535651471e-08,5e-05,PASS,
+A-grid,"floor ratio per added qubit, n=5..20 (H2 predicts 4)",,4.000..4.290,,,INFO,H2 slope -2 in log2 CONFIRMED
+A-grid,"truncation (k=4 sigma) bias, rupees",,0.1137..0.1145,,,INFO,"constant in n -> a second floor, not removed by adding qubits"
+A-design,strike snap distance by n (index points),,"n3:296.8, n4:1.9, n5:118.5, n6:51.1, n7:18.2, n8:1.9",,,INFO,"n=3,5,6 move the strike by 51-297 points; V_BS changes by up to 160 rupees"
+A-design,V_BS(snapped)-V_BS(actual) by n,,"n3:+160.81, n4:+0.93, n5:+59.84, n6:+25.09, n7:+8.81, n8:+0.93",,,INFO,"dominates the ladder at n=3,5,6 unless reported as its own rung"
+A-market,implied vol from V_mkt (K=25150),,0.12889,,,INFO,vs sigma_hist 0.12963
+A-market,parity forward = 25061.95 (A report),25061.9493,25061.949251634218,4.836578227696009e-05,0.001,PASS,
+A-market,contracts behind the primary V_mkt,,"CE vol=38, OI=780; PE vol=39",,,INFO,"very thin: V_mkt is a weak reference, not ground truth"
+A-market,implied dividend yield from parity forward,,0.0442,,,INFO,vs NSE Div Yield 0.0141: parity pair is not consistent with q
+B-oracle,n=3 loader max prob error < 1e-9,0.0,3.0531133177191805e-16,3.0531133177191805e-16,1e-09,PASS,
+B-oracle,n=3 exact oracle price == V_grid (A),511.5227233340351,511.5227233340352,1.1368683772161603e-13,1e-09,PASS,
+B-oracle,"n=3 oracle bias at c=0.1 (V_orc - V_grid, rupees)",,+5.9364,,,INFO,B reports 5.8-6.0 payoff units; confirmed
+B-oracle,n=4 loader max prob error < 1e-9,0.0,9.71445146547012e-16,9.71445146547012e-16,1e-09,PASS,
+B-oracle,n=4 exact oracle price == V_grid (A),368.3612768932423,368.3612768932423,0.0,1e-09,PASS,
+B-oracle,"n=4 oracle bias at c=0.1 (V_orc - V_grid, rupees)",,+5.9822,,,INFO,B reports 5.8-6.0 payoff units; confirmed
+B-oracle,n=5 loader max prob error < 1e-9,0.0,2.055300374337321e-14,2.055300374337321e-14,1e-09,PASS,
+B-oracle,n=5 exact oracle price == V_grid (A),430.8000508156201,430.8000508156202,5.684341886080802e-14,1e-09,PASS,
+B-oracle,"n=5 oracle bias at c=0.1 (V_orc - V_grid, rupees)",,+5.7663,,,INFO,B reports 5.8-6.0 payoff units; confirmed
+B-oracle,n=6 loader max prob error < 1e-9,0.0,1.2705114738054135e-14,1.2705114738054135e-14,1e-09,PASS,
+B-oracle,n=6 exact oracle price == V_grid (A),396.86449630245,396.8644963024501,1.1368683772161603e-13,1e-09,PASS,
+B-oracle,"n=6 oracle bias at c=0.1 (V_orc - V_grid, rupees)",,+5.8351,,,INFO,B reports 5.8-6.0 payoff units; confirmed
+B-iqae,"price error implied by delivered eps=0.01 (raw amplitude), n=5, c=0.1",,268.9 rupees (62% of the price),,,INFO,ALL of B's IQAE experiments are at a precision that does not resolve the price
+B-grover,"Aer vs sin^2((2k+1)theta), n=3, k in {0,1,4,7}",0.0,1.1890488593735427e-13,1.1890488593735427e-13,1e-09,PASS,
